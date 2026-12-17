@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/StockExchangeSimulator/StockExchangeSimulator.csproj" />
+  </Folder>
+</Solution>
